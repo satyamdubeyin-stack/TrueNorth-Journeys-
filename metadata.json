@@ -1,0 +1,6 @@
+{
+  "name": "TrueNorth Journeys",
+  "description": "Authentic All-India cab booking and spiritual city tour packages with transparent indicative fares, WhatsApp & email inquiries, advance token checkout, route assistant, and printable QR code studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
